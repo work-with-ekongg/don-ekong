@@ -20,9 +20,8 @@ The contact email is `officially.ekongg@gmail.com`. The supplied portrait and OF
 ## Deploy to GitHub Pages
 
 1. Push the repository to GitHub, using `main` as the deployment branch.
-2. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
-3. Push a commit to `main`, or run **Deploy to GitHub Pages** from the **Actions** tab. The workflow publishes the static files directly; no temporary project URL is hardcoded in the site.
-4. The deployed address appears in the workflow run and in **Settings → Pages**.
+2. The workflow enables GitHub Pages with **GitHub Actions** as its source on the first run, then publishes the static files.
+3. Check **Actions → Deploy to GitHub Pages** for deployment status and the deployed address; it also appears in **Settings → Pages**. No temporary project URL is hardcoded in the site.
 
 The site uses relative asset paths and in-page navigation, so it works both at a project-site base path and at a custom domain.
 
